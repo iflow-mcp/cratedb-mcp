@@ -2,11 +2,11 @@
 build-backend = "setuptools.build_meta"
 requires = [
   "setuptools>=42", # At least v42 of setuptools required.
-  "versioningit",
 ]
 
 [project]
 name = "iflow-mcp_crate-cratedb-mcp"
+version = "0.0.9"
 description = "CrateDB MCP Server for natural-language Text-to-SQL and documentation retrieval."
 readme = "README.md"
 keywords = [
@@ -66,9 +66,6 @@ classifiers = [
   "Topic :: System :: Systems Administration",
   "Topic :: Text Processing",
   "Topic :: Utilities",
-]
-dynamic = [
-  "version",
 ]
 dependencies = [
   "attrs",
@@ -200,11 +197,6 @@ ignore_missing_imports = true
 implicit_optional = true
 install_types = true
 non_interactive = true
-
-[tool.versioningit.vcs]
-method = "git-archive"
-default-tag = "v0.0.0"
-describe-subst = "$Format:%(describe:tags,match=v*)$"
 
 # ===================
 # Tasks configuration
